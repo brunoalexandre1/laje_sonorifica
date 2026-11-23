@@ -191,10 +191,20 @@ a{
 .passos{
     display: flex;
     gap: 24px;
+    border-top: 6px solid var(--tinta);
+    padding-top: 20px;
+    max-width: 36px;
 }
 
 .passo-numero{
-    border-top: 6px solid var(--tinta);
-    padding-top: 20px;
-    flex: 1;
+    font-family: var(--fonte-cartaz);
+    font-size: 98px;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--caixa-dagua);
+}
+
+.passos h3{
+    font-size: 32px;
+    margin-block: 8px 32px;
 }
